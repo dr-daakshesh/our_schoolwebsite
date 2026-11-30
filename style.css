@@ -1,6 +1,9 @@
 .header {
     background-color: orange;
     color: white;
-    height: 20vh;
+    height: 20vh
     padding: 15px;
     box-sizing: border-box;}
+body{background-color:white;
+     font-family:pacificio;}
+
