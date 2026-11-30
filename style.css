@@ -1,14 +1,51 @@
+/* Page Background and Font */
 body {
-  margin: 0;
+    font-family: Arial;
+    background-color: white;
+    text-align: center;
+    margin: 0;
 }
 
-.box {
-  background: orange;
-  padding: 20px;
+/* Top Title Box */
+.header {
+    background-color: orange;
+    color: white;
+    padding: 20px;
 }
 
-h1 {
-  color: white;
-  margin: 0;
+/* Pet Boxes */
+.card {
+    background-color: white;
+    border: 3px solid orange;
+    width: 300px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 10px;
 }
+
+/* Pet Pictures */
+img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Adopt Button */
+button {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Bottom Text */
+.footer {
+    background-color: orange;
+    color: white;
+    padding: 10px;
+    margin-top: 30px;
+}
+
 
