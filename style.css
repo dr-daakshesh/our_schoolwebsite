@@ -1,20 +1,8 @@
-
-* {
-  margin: 0%;
-  padding: 0%;
-}
-
 nav {
-  background: rgb(255, 200, 99);
+  background-color: orange;
   padding: 20px;
-}
-
-nav a {
-  color: white;
-  text-decoration: none;
-  margin: 15px;
-}
-
-nav h2 {
-  color: white;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
 }
