@@ -9,7 +9,10 @@ body {
   padding: 24px;
   box-sizing: border-box;
   background: #333333;
-  font-family: system-ui, -apple-system, sans-serif;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
 }
 
 .scene {
@@ -30,7 +33,7 @@ body {
   position: relative;
   transform-style: preserve-3d;
   transform: rotateX(var(--rotate-x, -20deg)) rotateY(var(--rotate-y, -30deg));
-  transition: transform 160ms ease-out;
+  transition: transform 1000ms ease-out;
 }
 
 .face {
