@@ -1,8 +1,71 @@
-nav {
-  background-color: orange;
-  padding: 20px;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: white;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 6%;
+  background-color: #ffd43b;
+  border-bottom: 3px solid orangered;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.brand {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
-  gap: 16px;
+  gap: 12px;
+}
+
+.brand img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.brand h2 {
+  color: #f58220;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #f58220;
+}
+
+main {
+  padding: 60px 8%;
+}
+
+main h1 {
+  color: #f58220;
+  margin-bottom: 15px;
+}
+
+main p {
+  font-size: 18px;
+  line-height: 1.7;
 }
