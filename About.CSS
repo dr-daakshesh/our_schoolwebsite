@@ -15,8 +15,8 @@ body {
   justify-content: space-between;
   align-items: center;
   padding: 15px 6%;
-  background-color: white;
-  border-bottom: 3px solid #ffd43b;
+  background-color: #ffd43b;
+  border-bottom: 3px solid orangered;
 
   position: sticky;
   top: 0;
