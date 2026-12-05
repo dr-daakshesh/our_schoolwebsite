@@ -56,10 +56,28 @@ body {
   color: #f58220;
 }
 
-.findacat {
-    text-align: center;
-    margin-top: 100px;
-    margin-left: 20px;
-    background-color: #ffd43b;
-    color: #333;
+.FYC {
+  display: block;
+  width: 200px;
+  margin: 30px;
+  padding: 10px 20px;
+  background-color: #c58e5f;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 50px;
+}
+
+.FYD {
+  display: block;
+  width: 200px;
+  margin: 30px;
+  padding: 10px 20px;
+  background-color: #c58e5f;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 50px;
 }
