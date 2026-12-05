@@ -70,8 +70,8 @@ main p {
   line-height: 1.7;
 }
 
-.title {
-  font-family: 'Arial Black', sans-serif;
+h1 {
+  font-family: "Arial Black", sans-serif;
   text-align: center;
   color: #333;
   margin: 30px 30px 30px 30px;
