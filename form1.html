@@ -1,13 +1,100 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Form</title>
-  </head>
-  <body>
+<head>
+    <meta charset="UTF-8">
+    <title>Pet Adoption Form</title>
+</head>
+<body>
+
+    <h1>Pet Adoption Application</h1>
+    <p>Fill out this form to find your new companion!</p>
+
     <form>
-      
+
+        <fieldset>
+            <legend>Personal Details</legend>
+
+            Full Name:
+            <input type="text" name="name" required>
+            <br><br>
+
+            Email:
+            <input type="email" name="email" required>
+            <br><br>
+
+            Phone Number:
+            <input type="tel" name="phone" required>
+            <br><br>
+
+            Age:
+            <input type="number" name="age" min="18" required>
+            <br><br>
+
+            Address:
+            <textarea name="address" rows="3" required></textarea>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Pet Preferences</legend>
+
+            Which pet would you like to adopt?
+            <br>
+            <input type="radio" name="pet" value="cat" required> Cat
+            <input type="radio" name="pet" value="dog"> Dog
+            <br><br>
+
+            Preferred Age:
+            <select name="age">
+                <option>Baby</option>
+                <option>Young</option>
+                <option>Adult</option>
+                <option>Any Age</option>
+            </select>
+            <br><br>
+
+            Preferred Gender:
+            <select name="gender">
+                <option>Male</option>
+                <option>Female</option>
+                <option>No Preference</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>About You</legend>
+
+            Have you owned a pet before?
+            <br>
+            <input type="radio" name="experience" value="yes"> Yes
+            <input type="radio" name="experience" value="no"> No
+            <br><br>
+
+            Where do you live?
+            <br>
+            <input type="radio" name="home" value="house"> House
+            <input type="radio" name="home" value="apartment"> Apartment
+            <br><br>
+
+            Why do you want to adopt?
+            <br>
+            <textarea name="reason" rows="4" cols="40" required></textarea>
+            <br><br>
+
+            <input type="checkbox" required>
+            I agree to take responsibility for the pet.
+        </fieldset>
+
+        <br>
+
+        <button type="submit">Submit Application</button>
+        <button type="reset">Reset</button>
+
     </form>
-  </body>
+
+</body>
 </html>
