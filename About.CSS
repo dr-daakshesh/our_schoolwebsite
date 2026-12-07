@@ -7,12 +7,15 @@ body {
 }
 
 .navbar {
-  background-color: #ff7b00;
-  color: white;
-  padding: 15px 30px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 15px 6%;
+  background-color: #ffd43b;
+  border-bottom: 3px solid orangered;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
 }
 
 .brand {
@@ -32,10 +35,11 @@ body {
 .brand h2 {
   margin: 0;
   font-size: 24px;
+  color: orangered;
 }
 
 .nav-links a {
-  color: white;
+  color: orangered;
   text-decoration: none;
   font-size: 18px;
   font-weight: bold;
@@ -46,8 +50,8 @@ body {
 
 .nav-links a.active,
 .nav-links a:hover {
-  background-color: white;
-  color: #ff7b00;
+  background-color: orangered;
+  color: white;
 }
 
 .about-box {
@@ -56,35 +60,33 @@ body {
   margin: 40px auto;
   padding: 35px;
   border-radius: 12px;
-  border-top: 6px solid #ff7b00;
+  border-top: 6px solid orangered;
 }
 
-h1 {
-  color: #ff7b00;
-  font-size: 32px;
-  margin-top: 0;
+h1, h2 {
+  color: orangered;
 }
 
-h2 {
-  color: #ff7b00;
-  font-size: 22px;
-  margin-top: 25px;
-}
-
-p {
+p, ul {
   font-size: 18px;
   line-height: 1.6;
 }
 
-ul {
-  font-size: 18px;
-  line-height: 1.8;
-}
-
 footer {
-  background-color: #ff7b00;
+  background-color: orangered;
   color: white;
   text-align: center;
-  padding: 12px;
+  padding: 15px;
   margin-top: 40px;
+}
+
+footer p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+footer a {
+  color: #ffd43b;
+  font-weight: bold;
+  text-decoration: none;
 }
