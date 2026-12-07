@@ -15,16 +15,25 @@
         <input type="email" name="Email" required>
         <br><br>
 
-        <label>Enter your DOB (Date of Birth)</label>
-        <input type="date" name="DOB">
+        <label>Enter your Phone Number</label>
+        <input type="tel" name="Phone" required>
         <br><br>
 
+        <label>Enter your DOB (Date of Birth)</label>
+        <input type="date" name="DOB" required>
+        <br><br>
+
+        <label>Enter your Occupation</label>
+        <input type="text" name="Occupation" required>
+        <br><br>
 
         Select your Animal Gender<br>
-        <input type="radio" name="Gender" value="Male"> Male<br>
-        <input type="radio" name="Gender" value="Female
-        <label>Adopt a Pet</label>
+        <input type="radio" name="Gender" value="Male" required> Male<br>
+        <input type="radio" name="Gender" value="Female"> Female<br>
+        <input type="radio" name="Gender" value="No Preference"> No Preference
         <br><br>
+
+        <label>Adopt a Pet</label>
         <select name="AdoptPet" required>
             <option value="">-- Select an Option --</option>
             <option value="Adopt a Cat">Adopt a Cat</option>
@@ -32,9 +41,26 @@
             <option value="Adopt Both">Adopt Both</option>
         </select>
         <br><br>
-        <label>Enter Your Address</label><br>
-        <textarea name="Address" cols="30" rows="5"></textarea>
+
+        <label>Preferred Pet Age</label>
+        <select name="AgePreference" required>
+            <option value="">-- Select Age --</option>
+            <option value="Puppy/Kitten">Puppy / Kitten</option>
+            <option value="Adult">Adult</option>
+            <option value="Senior">Senior</option>
+            <option value="Any">No Preference</option>
+        </select>
         <br><br>
+        <label>Enter Your Address</label><br>
+        <textarea name="Address" cols="30" rows="5" required></textarea>
+        <br><br>
+
+        <label>Why do you want to adopt a pet?</label><br>
+        <textarea name="Reason" cols="30" rows="4" required></textarea>
+        <br><br>
+
+        <input type="checkbox" name="AgreeCare" value="Agreed" required>
+        <label>I agree to vaccinate, sterilise, and care for the pet lifelong.</label>
         <br><br>
 
         <button type="submit">Submit</button>
