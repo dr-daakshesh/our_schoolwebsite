@@ -1,84 +1,121 @@
+
+<!DOCTYPE html>
 <html>
-  <head>
+<head>
     <title>Pet Adoption Form</title>
-  </head>
-  <body>
-    <form
-      action="https://api.sheetmonkey.io/form/aoAyMmtELqwCTDPvfG4Kf3"
-      method="POST"
-    >
-      <label>Enter your Name</label>
-      <input type="text" name="Name" required />
-      <br /><br />
-      <label><b>Enter your Phone Number</b></label
-      ><br />
-      <input
-        type="tel"
-        name="Phone"
-        pattern="[6-9][0-9]{9}"
-        maxlength="10"
-        placeholder="10-digit mobile number"
-        title="Please enter a valid 10-digit mobile number"
-        required
-      />
-      <br /><br />
+</head>
 
-      <label>Enter your Email</label>
-      <input type="email" name="Email" required />
-      <br /><br />
+<body bgcolor="#FFF5E6">
 
-      <label>Enter your Phone Number</label>
-      <input type="tel" name="Phone" required />
-      <br /><br />
+    <center>
+        <h1>PET ADOPTION FORM </h1>
+        <h3>Give a Pet a Loving Home!</h3>
+        <p>Adopt a pet and make a new best friend.</p>
+    </center>
 
-      <label>Enter your DOB (Date of Birth)</label>
-      <input type="date" name="DOB" required />
-      <br /><br />
+    <hr color="orange">
 
-      <label>Enter your Occupation</label>
-      <input type="text" name="Occupation" required />
-      <br /><br />
+    <center>
+        <h2> Your Details </h2>
+    </center>
 
-      Select your Animal Gender<br />
-      <input type="radio" name="Gender" value="Male" required /> Male<br />
-      <input type="radio" name="Gender" value="Female" /> Female<br />
-      <input type="radio" name="Gender" value="No Preference" /> No Preference
-      <br /><br />
+    <form action="https://api.sheetmonkey.io/form/aoAyMmtELqwCTDPvfG4Kf3"
+    method="POST">
 
-      <label>Adopt a Pet</label>
-      <select name="AdoptPet" required>
-        <option value="">-- Select an Option --</option>
-        <option value="Adopt a Cat">Adopt a Cat</option>
-        <option value="Adopt a Dog">Adopt a Dog</option>
-        <option value="Adopt Both">Adopt Both</option>
-      </select>
-      <br /><br />
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
 
-      <label>Preferred Pet Age</label>
-      <select name="AgePreference" required>
-        <option value="">-- Select Age --</option>
-        <option value="Puppy/Kitten">Puppy / Kitten</option>
-        <option value="Adult">Adult</option>
-        <option value="Senior">Senior</option>
-        <option value="Any">No Preference</option>
-      </select>
-      <br /><br />
-      <label>Enter Your Address</label><br />
-      <textarea name="Address" cols="30" rows="5" required></textarea>
-      <br /><br />
+            Enter your Name:<br>
+            <input type="text" name="Name" required>
+            <br><br>
 
-      <label>Why do you want to adopt a pet?</label><br />
-      <textarea name="Reason" cols="30" rows="4" required></textarea>
-      <br /><br />
+            Enter your Phone Number:<br>
+            <input type="tel" name="Phone"
+            pattern="[6-9][0-9]{9}" maxlength="10"
+            placeholder="10-digit mobile number" required>
+            <br><br>
 
-      <input type="checkbox" name="AgreeCare" value="Agreed" required />
-      <label
-        >I agree to vaccinate, sterilize, and care for the pet lifelong.</label
-      >
-      <br /><br />
+            Enter your Email:<br>
+            <input type="email" name="Email" required>
+            <br><br>
 
-      <button type="submit">Submit</button>
-      <button type="reset">Reset</button>
+            Enter your DOB:<br>
+            <input type="date" name="DOB" required>
+            <br><br>
+
+            Enter your Occupation:<br>
+            <input type="text" name="Occupation" required>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Pet Preferences</b></legend>
+
+            Select Animal Gender:<br>
+            <input type="radio" name="Gender" value="Male" required> Male
+            <br>
+            <input type="radio" name="Gender" value="Female"> Female
+            <br>
+            <input type="radio" name="Gender" value="No Preference"> No Preference
+            <br><br>
+
+            <label>Adopt a Pet:</label><br>
+            <select name="AdoptPet" required>
+                <option value="">-- Select an Option --</option>
+                <option value="Adopt a Cat">🐱 Adopt a Cat</option>
+                <option value="Adopt a Dog">🐶 Adopt a Dog</option>
+                <option value="Adopt Both">🐾 Adopt Both</option>
+            </select>
+            <br><br>
+
+            Preferred Pet Age:<br>
+            <select name="AgePreference" required>
+                <option value="">-- Select Age --</option>
+                <option value="Puppy/Kitten">Puppy / Kitten</option>
+                <option value="Adult">Adult</option>
+                <option value="Senior">Senior</option>
+                <option value="Any">No Preference</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Additional Information</b></legend>
+
+            Enter Your Address:<br>
+            <textarea name="Address" cols="35" rows="4" required></textarea>
+            <br><br>
+
+            Why do you want to adopt a pet?<br>
+            <textarea name="Reason" cols="35" rows="4" required></textarea>
+            <br><br>
+
+            <input type="checkbox" name="AgreeCare"
+            value="Agreed" required>
+            I agree to vaccinate, sterilize, and care for the pet lifelong.
+        </fieldset>
+
+        <br>
+
+        <center>
+            <h3>❤️ Ready to Welcome a New Friend?</h3>
+
+            <button type="submit">🐾 Submit Application</button>
+            &nbsp;
+            <button type="reset">Reset Form</button>
+        </center>
+
     </form>
-  </body>
+
+    <hr color="orange">
+
+    <center>
+        <h3>🐕 Thank You for Choosing Adoption! 🐈</h3>
+        <p>Adopt Love. Save Lives. Make Memories. ❤️</p>
+    </center>
+
+</body>
 </html>
