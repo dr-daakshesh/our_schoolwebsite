@@ -1,76 +1,84 @@
-
 <html>
-<head>
-    
+  <head>
     <title>Pet Adoption Form</title>
-</head>
-<body>
-    
+  </head>
+  <body>
+    <form
+      action="https://api.sheetmonkey.io/form/aoAyMmtELqwCTDPvfG4Kf3"
+      method="POST"
+    >
+      <label>Enter your Name</label>
+      <input type="text" name="Name" required />
+      <br /><br />
+      <label><b>Enter your Phone Number</b></label
+      ><br />
+      <input
+        type="tel"
+        name="Phone"
+        pattern="[6-9][0-9]{9}"
+        maxlength="10"
+        placeholder="10-digit mobile number"
+        title="Please enter a valid 10-digit mobile number"
+        required
+      />
+      <br /><br />
 
-    <form action="https://api.sheetmonkey.io/form/aoAyMmtELqwCTDPvfG4Kf3" method="POST">
+      <label>Enter your Email</label>
+      <input type="email" name="Email" required />
+      <br /><br />
 
-        <label>Enter your Name</label>
-        <input type="text" name="Name" required>
-        <br><br>
-        <label><b>Enter your Phone Number</b></label><br>
-<input type="tel" name="Phone" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10-digit mobile number" title="Please enter a valid 10-digit mobile number" required>
-<br><br>
+      <label>Enter your Phone Number</label>
+      <input type="tel" name="Phone" required />
+      <br /><br />
 
-        <label>Enter your Email</label>
-        <input type="email" name="Email" required>
-        <br><br>
+      <label>Enter your DOB (Date of Birth)</label>
+      <input type="date" name="DOB" required />
+      <br /><br />
 
-        <label>Enter your Phone Number</label>
-        <input type="tel" name="Phone" required>
-        <br><br>
+      <label>Enter your Occupation</label>
+      <input type="text" name="Occupation" required />
+      <br /><br />
 
-        <label>Enter your DOB (Date of Birth)</label>
-        <input type="date" name="DOB" required>
-        <br><br>
+      Select your Animal Gender<br />
+      <input type="radio" name="Gender" value="Male" required /> Male<br />
+      <input type="radio" name="Gender" value="Female" /> Female<br />
+      <input type="radio" name="Gender" value="No Preference" /> No Preference
+      <br /><br />
 
-        <label>Enter your Occupation</label>
-        <input type="text" name="Occupation" required>
-        <br><br>
+      <label>Adopt a Pet</label>
+      <select name="AdoptPet" required>
+        <option value="">-- Select an Option --</option>
+        <option value="Adopt a Cat">Adopt a Cat</option>
+        <option value="Adopt a Dog">Adopt a Dog</option>
+        <option value="Adopt Both">Adopt Both</option>
+      </select>
+      <br /><br />
 
-        Select your Animal Gender<br>
-        <input type="radio" name="Gender" value="Male" required> Male<br>
-        <input type="radio" name="Gender" value="Female"> Female<br>
-        <input type="radio" name="Gender" value="No Preference"> No Preference
-        <br><br>
+      <label>Preferred Pet Age</label>
+      <select name="AgePreference" required>
+        <option value="">-- Select Age --</option>
+        <option value="Puppy/Kitten">Puppy / Kitten</option>
+        <option value="Adult">Adult</option>
+        <option value="Senior">Senior</option>
+        <option value="Any">No Preference</option>
+      </select>
+      <br /><br />
+      <label>Enter Your Address</label><br />
+      <textarea name="Address" cols="30" rows="5" required></textarea>
+      <br /><br />
 
-        <label>Adopt a Pet</label>
-        <select name="AdoptPet" required>
-            <option value="">-- Select an Option --</option>
-            <option value="Adopt a Cat">Adopt a Cat</option>
-            <option value="Adopt a Dog">Adopt a Dog</option>
-            <option value="Adopt Both">Adopt Both</option>
-        </select>
-        <br><br>
+      <label>Why do you want to adopt a pet?</label><br />
+      <textarea name="Reason" cols="30" rows="4" required></textarea>
+      <br /><br />
 
-        <label>Preferred Pet Age</label>
-        <select name="AgePreference" required>
-            <option value="">-- Select Age --</option>
-            <option value="Puppy/Kitten">Puppy / Kitten</option>
-            <option value="Adult">Adult</option>
-            <option value="Senior">Senior</option>
-            <option value="Any">No Preference</option>
-        </select>
-        <br><br>
-        <label>Enter Your Address</label><br>
-        <textarea name="Address" cols="30" rows="5" required></textarea>
-        <br><br>
+      <input type="checkbox" name="AgreeCare" value="Agreed" required />
+      <label
+        >I agree to vaccinate, sterilize, and care for the pet lifelong.</label
+      >
+      <br /><br />
 
-        <label>Why do you want to adopt a pet?</label><br>
-        <textarea name="Reason" cols="30" rows="4" required></textarea>
-        <br><br>
-
-        <input type="checkbox" name="AgreeCare" value="Agreed" required>
-        <label>I agree to vaccinate, sterilise, and care for the pet lifelong.</label>
-        <br><br>
-
-        <button type="submit">Submit</button>
-        <button type="reset">Reset</button>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
     </form>
-
-</body>
+  </body>
 </html>
