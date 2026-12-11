@@ -3,48 +3,83 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us - Adopt a Pet</title>
-    <link rel="stylesheet" href="About.css" />
+    <meta
+      name="description"
+      content="Learn about Adopt a Pet and our mission to help cats and dogs find loving forever homes."
+    />
+    <title>About Adopt a Pet</title>
+    <link rel="stylesheet" href="navbar.css" />
+    <link rel="stylesheet" href="about.css" />
   </head>
+
   <body>
-  
-    <nav class="navbar">
+    <nav class="navbar" aria-label="Main navigation">
       <div class="brand">
-        <img src="logo.png" alt="Pet logo" />
+        <img src="logo.png" alt="" />
         <h2>Adopt a Pet</h2>
       </div>
+
       <div class="nav-links">
         <a href="index.html">Home</a>
-        <a href="about.html" class="active">About</a>
+        <a href="find_your_companion.html">Find a Pet</a>
+        <a href="about.html" class="active" aria-current="page">About</a>
       </div>
     </nav>
 
-    <main class="about-box">
-      <h1>About Us</h1>
-      <p>
-        We are students at <strong>Glendale International School</strong>, and
-        we are working on a special project to help pets find their forever
-        homes.
-      </p>
-      <p>
-        Our goal is to create a friendly platform that connects pet owners
-        with kind adopters, making it easier for every pet to find a loving
-        family.
-      </p>
+    <main class="about-page">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">About us</p>
+          <h1>Every pet deserves a loving home.</h1>
+          <p>
+            Adopt a Pet is a student-led project from Glendale International
+            School that helps cats and dogs find safe, caring families.
+          </p>
+          <p>
+            We created this website to make it easier for people to understand
+            adoption and for rescued pets to find a responsible, lifelong home.
+          </p>
+          <a class="button" href="find_your_companion.html">
+            Find a companion
+          </a>
+        </div>
+      </section>
 
-      <h2>What We Do</h2>
-      <ul>
-        <li>Help abandoned and rescue pets find safe homes.</li>
-        <li>Connect caring families with pets that need love.</li>
-        <li>Teach our community about taking good care of animals.</li>
-      </ul>
+      <section class="content">
+        <article>
+          <h2>Who We Are</h2>
+          <p>
+            We are a team of four friends and students who care about animal
+            welfare. We wanted to use our school project to spread kindness,
+            raise awareness, and encourage people to adopt instead of abandon
+            pets.
+          </p>
+          <p>
+            By bringing adoption information together in one place, we hope to
+            help families make thoughtful decisions and give pets the loving
+            homes they deserve.
+          </p>
+        </article>
+
+        <article>
+          <h2>Our Mission</h2>
+          <p>
+            Our mission is to help abandoned and rescued cats and dogs find
+            safety, good healthcare, food, shelter, and a family that will care
+            for them for life.
+          </p>
+          <p>
+            We also want to teach the community about responsible pet ownership,
+            regular vaccinations, patience, training, and the importance of
+            spending time with pets.
+          </p>
+        </article>
+      </section>
     </main>
 
-    
-    <footer>
-      <p>Made by Glendale International School Students</p>
+    <footer class="site-footer">
+      Created by Glendale International School students -
+      <a href="mailto:Adoptly41@gmail.com">Adoptly41@gmail.com</a>
     </footer>
-
-   
   </body>
 </html>
