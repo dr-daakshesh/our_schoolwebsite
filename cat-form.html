@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Cat Adoption Form</title>
+  </head>
+  <body style="font-family: Arial, sans-serif; background: #fff5e6; margin: 0;">
+    <div style="max-width: 500px; margin: 30px auto; background: white; padding: 20px;">
+      <h1>Adopt a Cat</h1>
+      <p>Enter a few details to apply.</p>
+
+      <form action="https://api.sheetmonkey.io/form/aoAyMmtELqwCTDPvfG4Kf3" method="post">
+        <label for="name">Name:</label><br />
+        <input id="name" name="Name" type="text" required /><br /><br />
+
+        <label for="phone">Phone Number:</label><br />
+        <input id="phone" name="Phone" type="tel" required /><br /><br />
+
+        <label for="cat">Cat:</label><br />
+        <select id="cat" name="AdoptPet" required>
+          <option value="">Select a cat</option>
+          <option>Misty</option>
+          <option>Lily</option>
+          <option>Oreo</option>
+          <option>Simba</option>
+          <option>Bella</option>
+          <option>Oliver</option>
+          <option>Cleo</option>
+          <option>Shadow</option>
+          <option>Nala</option>
+          <option>Leo</option>
+        </select><br /><br />
+
+        <button type="submit">Submit Application</button>
+      </form>
+    </div>
+
+    <script>
+      const selectedCat = new URLSearchParams(window.location.search).get("cat");
+      if (selectedCat) {
+        document.getElementById("cat").value = selectedCat;
+      }
+    </script>
+  </body>
+</html>
