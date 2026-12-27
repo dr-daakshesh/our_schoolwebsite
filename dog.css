@@ -108,3 +108,17 @@ h1 {
   border-radius: 50px;
   transition: background-color 0.3s ease;
 }
+
+div.dog-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+
+div p img {
+  width: auto;
+  height: 200px;
+  border-radius: 10px;
+}
